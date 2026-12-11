@@ -566,8 +566,8 @@ button, input {
 }
 
 .char-slot {
-  width: min(440px, 88vw);
-  max-height: 78%;
+  width: min(290px, 72vw);
+  max-height: 62%;
   display: flex;
   justify-content: center;
   align-items: flex-end;
@@ -590,7 +590,7 @@ button, input {
   width: auto;
   max-width: 100%;
   height: auto;
-  max-height: 64dvh;
+  max-height: 46dvh;
   object-fit: contain;
   object-position: bottom center;
   display: block;
@@ -600,7 +600,7 @@ button, input {
 }
 
 .char-slot .char-art-wrap[data-member="hueningkai"] .char-photo {
-  max-height: 52dvh;
+  max-height: 38dvh;
 }
 
 .char-slot .char-art-wrap.expr-smile .char-photo {
@@ -1543,15 +1543,15 @@ button, input {
   }
 
   .char-slot {
-    width: min(330px, 86vw);
+    width: min(255px, 68vw);
   }
 
   .char-slot .char-photo {
-    max-height: 56dvh;
+    max-height: 42dvh;
   }
 
   .char-slot .char-art-wrap[data-member="hueningkai"] .char-photo {
-    max-height: 45dvh;
+    max-height: 35dvh;
   }
 
   .dialogue-box {
